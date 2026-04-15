@@ -7,24 +7,50 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		003CC05BCB954599B4984605 /* Commissioner-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C9CBEFFDEDD240778FDB890E /* Commissioner-ExtraBold.ttf */; };
+		04192431A85A4E73BFD5B719 /* Cormorant-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4C73FC133042498C8630E54F /* Cormorant-Italic.ttf */; };
+		09E2277DE57A448BB34DD270 /* Cormorant-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8FAB5B6EDB594FEDB639DEB2 /* Cormorant-Regular.ttf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-StoriesAndLaughsBookOfTravel.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-StoriesAndLaughsBookOfTravel.a */; };
+		0EC5B11DAFA3498D96749257 /* Cormorant-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F296A790F553418DA98E09D5 /* Cormorant-Medium.ttf */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		2E95D2D0A88B44A421A092A6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		3727E0D02594426DA7ABEB4D /* Commissioner-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 27556144C3514D05B59ABBEB /* Commissioner-Bold.ttf */; };
+		515002814E3D451790D3A517 /* Commissioner-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1232CCE7B914D7AB53D2B0C /* Commissioner-Black.ttf */; };
+		5D2AA375C9BA49F3BBBB6362 /* Commissioner-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 434FBEBF6FEF427E8B08F635 /* Commissioner-Medium.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		793E2386686147E4801AC436 /* Cormorant-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7FE0E422D6984FE484AE540E /* Cormorant-Bold.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8862F80E14EE43A6892566C0 /* Commissioner-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 02AFCDFE716D49778D78C368 /* Commissioner-SemiBold.ttf */; };
+		88C8021728C34009A8F950F9 /* Cormorant-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BB528AF7074A4D669012281B /* Cormorant-SemiBold.ttf */; };
+		95C4F4701F604D63A58A04AE /* Commissioner-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 662FD226F639417DA2B2DFCC /* Commissioner-Regular.ttf */; };
+		AC04791264A24B5692685788 /* Commissioner-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8E8655807E1E44D7990FD6AA /* Commissioner-Light.ttf */; };
+		CF8F103C01AF400F9247CE4B /* Cormorant-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AA8C0D3E12E04CCE87D3BB11 /* Cormorant-Light.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		02AFCDFE716D49778D78C368 /* Commissioner-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Commissioner-SemiBold.ttf"; path = "../assets/f/Commissioner-SemiBold.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* StoriesAndLaughsBookOfTravel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StoriesAndLaughsBookOfTravel.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = StoriesAndLaughsBookOfTravel/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = StoriesAndLaughsBookOfTravel/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = StoriesAndLaughsBookOfTravel/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		27556144C3514D05B59ABBEB /* Commissioner-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Commissioner-Bold.ttf"; path = "../assets/f/Commissioner-Bold.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-StoriesAndLaughsBookOfTravel.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StoriesAndLaughsBookOfTravel.debug.xcconfig"; path = "Target Support Files/Pods-StoriesAndLaughsBookOfTravel/Pods-StoriesAndLaughsBookOfTravel.debug.xcconfig"; sourceTree = "<group>"; };
+		434FBEBF6FEF427E8B08F635 /* Commissioner-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Commissioner-Medium.ttf"; path = "../assets/f/Commissioner-Medium.ttf"; sourceTree = "<group>"; };
+		4C73FC133042498C8630E54F /* Cormorant-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Cormorant-Italic.ttf"; path = "../assets/f/Cormorant-Italic.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-StoriesAndLaughsBookOfTravel.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-StoriesAndLaughsBookOfTravel.release.xcconfig"; path = "Target Support Files/Pods-StoriesAndLaughsBookOfTravel/Pods-StoriesAndLaughsBookOfTravel.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-StoriesAndLaughsBookOfTravel.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-StoriesAndLaughsBookOfTravel.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		662FD226F639417DA2B2DFCC /* Commissioner-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Commissioner-Regular.ttf"; path = "../assets/f/Commissioner-Regular.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = StoriesAndLaughsBookOfTravel/AppDelegate.swift; sourceTree = "<group>"; };
+		7FE0E422D6984FE484AE540E /* Cormorant-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Cormorant-Bold.ttf"; path = "../assets/f/Cormorant-Bold.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = StoriesAndLaughsBookOfTravel/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8E8655807E1E44D7990FD6AA /* Commissioner-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Commissioner-Light.ttf"; path = "../assets/f/Commissioner-Light.ttf"; sourceTree = "<group>"; };
+		8FAB5B6EDB594FEDB639DEB2 /* Cormorant-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Cormorant-Regular.ttf"; path = "../assets/f/Cormorant-Regular.ttf"; sourceTree = "<group>"; };
+		AA8C0D3E12E04CCE87D3BB11 /* Cormorant-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Cormorant-Light.ttf"; path = "../assets/f/Cormorant-Light.ttf"; sourceTree = "<group>"; };
+		BB528AF7074A4D669012281B /* Cormorant-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Cormorant-SemiBold.ttf"; path = "../assets/f/Cormorant-SemiBold.ttf"; sourceTree = "<group>"; };
+		C1232CCE7B914D7AB53D2B0C /* Commissioner-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Commissioner-Black.ttf"; path = "../assets/f/Commissioner-Black.ttf"; sourceTree = "<group>"; };
+		C9CBEFFDEDD240778FDB890E /* Commissioner-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Commissioner-ExtraBold.ttf"; path = "../assets/f/Commissioner-ExtraBold.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F296A790F553418DA98E09D5 /* Cormorant-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Cormorant-Medium.ttf"; path = "../assets/f/Cormorant-Medium.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,6 +86,26 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		5DBF07A3A77641BE9BADA33D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F296A790F553418DA98E09D5 /* Cormorant-Medium.ttf */,
+				8FAB5B6EDB594FEDB639DEB2 /* Cormorant-Regular.ttf */,
+				C9CBEFFDEDD240778FDB890E /* Commissioner-ExtraBold.ttf */,
+				8E8655807E1E44D7990FD6AA /* Commissioner-Light.ttf */,
+				27556144C3514D05B59ABBEB /* Commissioner-Bold.ttf */,
+				434FBEBF6FEF427E8B08F635 /* Commissioner-Medium.ttf */,
+				BB528AF7074A4D669012281B /* Cormorant-SemiBold.ttf */,
+				AA8C0D3E12E04CCE87D3BB11 /* Cormorant-Light.ttf */,
+				7FE0E422D6984FE484AE540E /* Cormorant-Bold.ttf */,
+				C1232CCE7B914D7AB53D2B0C /* Commissioner-Black.ttf */,
+				662FD226F639417DA2B2DFCC /* Commissioner-Regular.ttf */,
+				4C73FC133042498C8630E54F /* Cormorant-Italic.ttf */,
+				02AFCDFE716D49778D78C368 /* Commissioner-SemiBold.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
 			isa = PBXGroup;
 			children = (
@@ -75,6 +121,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				5DBF07A3A77641BE9BADA33D /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -161,6 +208,19 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				2E95D2D0A88B44A421A092A6 /* PrivacyInfo.xcprivacy in Resources */,
+				0EC5B11DAFA3498D96749257 /* Cormorant-Medium.ttf in Resources */,
+				09E2277DE57A448BB34DD270 /* Cormorant-Regular.ttf in Resources */,
+				003CC05BCB954599B4984605 /* Commissioner-ExtraBold.ttf in Resources */,
+				AC04791264A24B5692685788 /* Commissioner-Light.ttf in Resources */,
+				3727E0D02594426DA7ABEB4D /* Commissioner-Bold.ttf in Resources */,
+				5D2AA375C9BA49F3BBBB6362 /* Commissioner-Medium.ttf in Resources */,
+				88C8021728C34009A8F950F9 /* Cormorant-SemiBold.ttf in Resources */,
+				CF8F103C01AF400F9247CE4B /* Cormorant-Light.ttf in Resources */,
+				793E2386686147E4801AC436 /* Cormorant-Bold.ttf in Resources */,
+				515002814E3D451790D3A517 /* Commissioner-Black.ttf in Resources */,
+				95C4F4701F604D63A58A04AE /* Commissioner-Regular.ttf in Resources */,
+				04192431A85A4E73BFD5B719 /* Cormorant-Italic.ttf in Resources */,
+				8862F80E14EE43A6892566C0 /* Commissioner-SemiBold.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -191,9 +251,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StoriesAndLaughsBookOfTravel/Pods-StoriesAndLaughsBookOfTravel-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StoriesAndLaughsBookOfTravel/Pods-StoriesAndLaughsBookOfTravel-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -230,9 +294,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StoriesAndLaughsBookOfTravel/Pods-StoriesAndLaughsBookOfTravel-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-StoriesAndLaughsBookOfTravel/Pods-StoriesAndLaughsBookOfTravel-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -273,7 +341,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fkdorpfj.strnfs;
 				PRODUCT_NAME = StoriesAndLaughsBookOfTravel;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -300,7 +368,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fkdorpfj.strnfs;
 				PRODUCT_NAME = StoriesAndLaughsBookOfTravel;
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -376,10 +444,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
@@ -448,10 +513,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
