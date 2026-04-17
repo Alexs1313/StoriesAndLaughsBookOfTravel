@@ -144,7 +144,7 @@ const Storiesandlghstravlachv = () => {
                 }
                 style={[
                   styles.storiesandlghstravlachvCard,
-                  storiesandlghstravlCardShadow,
+
                   isDarkCard && styles.storiesandlghstravlachvCardDark,
                 ]}>
                 <View style={styles.storiesandlghstravlachvCardInner}>

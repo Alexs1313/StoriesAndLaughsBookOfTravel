@@ -54,10 +54,7 @@ const StoriesandlghstravlJokeCard = ({
           ? ['#1E0F0BCC', '#1E0F0BCC']
           : ['rgba(217, 58, 26, 0.1)', 'rgba(242, 106, 46, 0.15)']
       }
-      style={[
-        styles.storiesandlghstravlsavdJokeCard,
-        storiesandlghstravlCardShadow,
-      ]}>
+      style={[styles.storiesandlghstravlsavdJokeCard]}>
       <View style={styles.storiesandlghstravlsavdJokeCardInner}>
         <Text style={styles.storiesandlghstravlsavdJokeText}>{item.text}</Text>
         <View style={styles.storiesandlghstravlsavdJokeActions}>

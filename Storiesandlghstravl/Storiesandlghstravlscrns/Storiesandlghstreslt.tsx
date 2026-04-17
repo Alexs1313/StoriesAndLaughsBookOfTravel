@@ -144,7 +144,7 @@ const Storiesandlghstreslt = () => {
             ? ['#1E0F0BCC', '#1E0F0BCC']
             : ['rgba(217, 58, 26, 0.08)', 'rgba(242, 106, 46, 0.12)']
         }
-        style={[styles.card, storiesandlghstravlCardShadow]}>
+        style={[styles.card]}>
         <View style={styles.cardInner}>
           <Text style={styles.date}>{storiesandlghstravlFormatDate(d)}</Text>
           <Text style={styles.time}>{storiesandlghstravlFormatTime(d)}</Text>

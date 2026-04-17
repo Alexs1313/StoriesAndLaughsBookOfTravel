@@ -72,10 +72,7 @@ const StoriesandlghstravlstrsListCard = ({
   return (
     <LinearGradient
       colors={['rgba(217, 58, 26, 0.1)', 'rgba(242, 106, 46, 0.15)']}
-      style={[
-        styles.storiesandlghstravlstrsListCard,
-        storiesandlghstravlCardShadow,
-      ]}>
+      style={[styles.storiesandlghstravlstrsListCard]}>
       <View style={{}}>
         <Pressable
           onPress={onOpen}
@@ -744,6 +741,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(119, 46, 15, 0.2)',
     borderWidth: 1,
     borderColor: '#FFD36A33',
+    marginBottom: 30,
   },
   storiesandlghstravlstrsRateTitle: {
     fontFamily: 'Cormorant-SemiBold',
@@ -769,7 +767,6 @@ const styles = StyleSheet.create({
     shadowOffset: {width: 0, height: 3},
     shadowOpacity: 0.2,
     shadowRadius: 4,
-    elevation: 4,
   },
   storiesandlghstravlstrsRateBtnOn: {
     borderColor: '#FFD96688',
