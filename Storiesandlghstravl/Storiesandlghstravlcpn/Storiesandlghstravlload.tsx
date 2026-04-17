@@ -13,81 +13,88 @@ av.addListener(() => {
 });
 
 const storiesandlghstravlLoaderHTML = `
-<!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<style>
-  body {
-    margin: 0;
-    padding: 0;
-    background: transparent;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-  }
+ <!DOCTYPE html>
+    <html>
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <style>
+          body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: transparent;
+          }
 
-  .loaderBar {
-    width: calc(160px / 0.707);
-    height: 10px;
-    background: #F9F9F9;
-    border-radius: 10px;
-    border: 1px solid #006DFE;
-    position: relative;
-    overflow: hidden;
-  }
+          .loader {
+            width: 48px;
+            height: 48px;
+            position: relative;
+          }
 
-  .loaderBar::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 100%;
-    border-radius: 5px;
-    background: repeating-linear-gradient(
-      45deg,
-      #0031F2 0 30px,
-      #006DFE 0 40px
-    );
-    background-size: 200% 100%;
-    animation: fillProgress 6s ease-in-out infinite,
-               lightEffect 1s linear infinite;
-  }
+          .loader:before {
+            content: '';
+            width: 48px;
+            height: 5px;
+            background: #f0808050;
+            position: absolute;
+            top: 60px;
+            left: 0;
+            border-radius: 50%;
+            animation: shadow324 0.5s linear infinite;
+          }
 
-  @keyframes fillProgress {
-    0% { width: 0; }
-    33% { width: 33.333%; }
-    66% { width: 66.67%; }
-    100% { width: 100%; }
-  }
+          .loader:after {
+            content: '';
+            width: 100%;
+            height: 100%;
+            background: #f08080;
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-radius: 4px;
+            animation: jump7456 0.5s linear infinite;
+          }
 
-  @keyframes lightEffect {
-    0%,20%,40%,60%,80%,100% {
-      background: repeating-linear-gradient(
-        45deg,
-        #0031F2 0 30px,
-        #006DFE 0 40px
-      );
-      background-size: 200% 100%;
-    }
+          @keyframes jump7456 {
+            15% {
+              border-bottom-right-radius: 3px;
+            }
 
-    10%,30%,50%,70%,90% {
-      background: repeating-linear-gradient(
-        45deg,
-        #0031F2 0 30px,
-        #006DFE 0 40px,
-        rgba(255,255,255,0.3) 0 40px
-      );
-      background-size: 200% 100%;
-    }
-  }
-</style>
-</head>
-<body>
-  <div class="loaderBar"></div>
-</body>
-</html>
+            25% {
+              transform: translateY(9px) rotate(22.5deg);
+            }
+
+            50% {
+              transform: translateY(18px) scale(1, .9) rotate(45deg);
+              border-bottom-right-radius: 40px;
+            }
+
+            75% {
+              transform: translateY(9px) rotate(67.5deg);
+            }
+
+            100% {
+              transform: translateY(0) rotate(90deg);
+            }
+          }
+
+          @keyframes shadow324 {
+            0%, 100% {
+              transform: scale(1, 1);
+            }
+
+            50% {
+              transform: scale(1.2, 1);
+            }
+          }
+        </style>
+      </head>
+      <body>
+        <div class="loader"></div>
+      </body>
+    </html>
 `;
 
 const Storiesandlghstravlload = () => {

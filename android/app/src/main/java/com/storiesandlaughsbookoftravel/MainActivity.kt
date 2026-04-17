@@ -1,4 +1,4 @@
-package com.storiesandlaughsbookoftravel
+package com.book.of.travel.fa.stories
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

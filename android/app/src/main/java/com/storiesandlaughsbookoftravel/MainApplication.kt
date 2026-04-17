@@ -1,4 +1,4 @@
-package com.storiesandlaughsbookoftravel
+package com.book.of.travel.fa.stories
 
 import android.app.Application
 import com.facebook.react.PackageList

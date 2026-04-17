@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.storiesandlaughsbookoftravel"
+    namespace "com.book.of.travel.fa.stories"
     defaultConfig {
-        applicationId "com.storiesandlaughsbookoftravel"
+        applicationId "com.book.of.travel.fa.stories"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
